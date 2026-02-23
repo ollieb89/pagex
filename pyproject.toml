@@ -1,0 +1,13 @@
+[project]
+name = "pagex"
+version = "0.1.0"
+description = "Local agent file library indexer"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+pagex = "pagex_cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
