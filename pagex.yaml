@@ -1,0 +1,22 @@
+# PageX configuration — https://github.com/pagex
+model: sentence-transformers/all-MiniLM-L6-v2
+
+default_types:
+  - .md
+  - .py
+  - .ts
+  - .js
+  - .json
+  - .yaml
+
+exclude:
+  - node_modules
+  - .git
+  - __pycache__
+  - dist
+  - .venv
+  - "*.pyc"
+
+sources:
+  example-source:
+    path: ~/path/to/your/agent-files
