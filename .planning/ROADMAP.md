@@ -29,13 +29,13 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Deleting a file and running `pagex index` removes that file's chunks from the index (no ghost documents)
   4. User can configure which directories and file types to index via `pagex.yaml`, with named source support
   5. Changing the embedding model in config and running `pagex index --full` produces a clean reindex with the new model (no stale vectors from mismatched model)
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 01-01: Pixi environment setup, config schema (`pagex.yaml`), and typed `Config` dataclass
-- [ ] 01-02: sqlite-vec store (`store.py`), schema design, and embedder abstraction (sentence-transformers + OpenAI)
-- [ ] 01-03: Scanner, change detector (mtime + sha256), and file-type-aware chunker
-- [ ] 01-04: Indexer orchestration (`pagex index` command) with incremental update and stale chunk cleanup
+- [ ] 01-01-PLAN.md — Pixi environment + dependencies, pagex/config.py (Config dataclass, two-level resolution)
+- [ ] 01-02-PLAN.md — sqlite-vec store (pagex/store.py) and embedder abstraction (pagex/embedder.py)
+- [ ] 01-03-PLAN.md — TDD: scanner, change detector, and file-type-aware chunker
+- [ ] 01-04-PLAN.md — Indexer orchestration (pagex/indexer.py) and `pagex index` CLI command
 
 ### Phase 2: Query Engine + CLI
 **Goal**: Users can search their indexed agent library with natural language queries and get ranked, filterable results from the terminal
@@ -88,7 +88,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation + Indexing Pipeline | 0/4 | Not started | - |
+| 1. Foundation + Indexing Pipeline | 0/4 | Planned | - |
 | 2. Query Engine + CLI | 0/2 | Not started | - |
 | 3. MCP Server + Python API | 0/2 | Not started | - |
 | 4. Classification + AI Summaries | 0/2 | Not started | - |
